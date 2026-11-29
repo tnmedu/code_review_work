@@ -31,5 +31,7 @@ class CalculatorTest {
     void solver() {
         // 100 / 4 + 8 * 3 - 5 = 25 + 24 - 5 = 44
         assertEquals(44, calculator.solver());
+        // (10 + 5) ^ 2 - 10 / 2 = 30 - 5 = 25
+        assertEquals(25, calculator.solverOther());
     }
 }
