@@ -22,10 +22,10 @@ public class Calculator {
         return dif(c, 5);          // 44
     }
     public int solverOther() {
-        // (10 + 5) ^ 2 - 10 / 2 = 25
+        // (10 + 5) * 2 - 10 / 2 = 25
         int first = add(10, 5);
-        int second = times(sum, 2);
+        int second = times(first, 2);
         int third = div(10, 2);
-        return dif(product, quotient);
+        return dif(second, third);
     }  
 }
