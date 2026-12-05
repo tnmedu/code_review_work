@@ -27,5 +27,19 @@ public class Calculator {
         int second = times(first, 2);
         int third = div(10, 2);
         return dif(second, third);
-    }  
+    }
+     public int solverSharov() {
+        // Мое уравнение: (20 * 3) - (50 / 5) + 10 = 60 - 10 + 10 = 60
+        int a = times(20, 3);      // 60
+        int b = div(50, 5);        // 10
+        int c = dif(a, b);         // 50
+        return add(c, 10);         // 60
+    }
+        public int solverOtherSharov() {
+        // Мое второе уравнение: (100 / 10) + (7 * 5) - 2 = 10 + 35 - 2 = 43
+        int a = div(100, 10);      // 10
+        int b = times(7, 5);       // 35
+        int c = add(a, b);         // 45
+        return dif(c, 2);          // 43
+    }
 }
