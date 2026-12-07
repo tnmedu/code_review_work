@@ -14,6 +14,8 @@ public class Calculator {
     public int times(int a, int b) {
         return a * b;
     }
+
+    // Привет!
     public int solver() {
         // 100 / 4 + 8 * 3 - 5 = 25 + 24 - 5 = 44
         int a = div(100, 4);       // 25
